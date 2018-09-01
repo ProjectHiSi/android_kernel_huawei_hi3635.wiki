@@ -1,1 +1,1 @@
-Flash the zip, that can be found in _[Releases]_(https://github.com/ProjectHiSi/android_kernel_huawei_hi3635/releases), in TWRP.
+Flash the zip, that can be found in [Releases](https://github.com/ProjectHiSi/android_kernel_huawei_hi3635/releases), in TWRP.
